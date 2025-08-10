@@ -1,38 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
+    <!--INTRODUCTION AVEC LES DIFFERENTS LIENS-->
 <head>
+    <link rel="stylesheet" href="./ASSETS/CSS/start-styles.css">
+    <link rel="stylesheet" href="./Icones/css/all.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon CV en ligne</title>
 </head>
 <body>
+     <!--EN TETE DU CV AVEC PRESENTATION, PHOTO DE PROFIL, COORDONNEES + ICONES -->
     <header>
-        <img src="MOI.JPG" alt="photo de moi" width="150" height="150">
+    <div class="profile-picture">
+        <a href="MOI.JPG" target="fenêtre définie"></a>
+        <img src="MOI.JPG" alt="photo de profile">
+     </div>
+     <div class="infos">
+          <!--PRESENTATION-->
         <h1> Sinzogan Audrey</h1>
-        <h2> Developpeur Web et Web Mobile</h2>
-        <a href="mailto:" target="charline-zozo@live.fr"> Email</a>
-        <a href="tel:" target="0645760010"> Téléphone</a>
+        <h2>Developpeur Web et Web Mobile</h2>
+         <!--ICONE MAIL-->
+        <i class="fa-regular fa-envelope"></i>
+        <a href="mailto:" target="charline-zozo@live.fr">Email</a>
+          <!--ICONE TELEPHONE-->
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:" target="0645760010">Téléphone</a>
+          <!--ICONE MAISON-->
+        <i class="fa-regular fa-house"></i>
         <a href="https://www.google.fr/maps/place/Louvres/@49.0493849,2.4991058,17z/data=!3m1!4b1!4m6!3m5!1s0x47e63fa3fc0f5fe5:0xb543ad30a194070d!8m2!3d49.0493849!4d2.5016807!16s%2Fg%2F121hg1y4?entry=ttu&g_ep=EgoyMDI1MDgwNS4wIKXMDSoASAFQAw%3D%3D" target="fenêtre definie">Adresse</a>
+         <!--ICONE VOITURE-->
+        <i class="fa-regular fa-car"></i>
         <p>Permis B</p>
+    </div>
     </header> 
-
+     <!--CORPS DU CV AVEC PRSENTATION DES DIFFERENTES COMPETENCES -->
 <main>
 <section>
     <h3>Compétences</h3>
-<div>HTML</div>
-<div>CSS</div>
-<div>Javascript</div>
-<div>PHP</div>
+<p>HTML</p>
+<p>CSS</p>
+<p>Javascript</p>
+<p>PHP</p>
 </section>
-
-<section>
+    <section>
     <h3>Langues</h3>
 <div>Français         Langue maternelle</div>
 <div>Anglais          Intermédiaire</div>
 <div>Espagnol         Notions</div>
 </section>
 
-<section>
+    <section>
     <h3> Qualités</h3>
 <ul>
     <li>Esprit d'équipe</li>
@@ -41,7 +58,7 @@
     <li>Rigureuse</li>
 </ul>
 </section>
-<section>
+    <section>
     <h3>Centres d'intérêt</h3>
 <ul>
     <li>Voyages</li>
@@ -51,7 +68,7 @@
 </ul>
 </section>
 
-<section>
+<section class="One">
     <h3>Profil</h3>
     <p>Je m'appel Audrey j'ai 29 ans, je suis en renconversion professionelle.
         J'ai effectué mes études dans le domaine de l'hôtellerie-restauration et son management.
@@ -61,7 +78,7 @@
     </p>
 </section>
 
-<section>
+<sectio class="One">
     <div>
     <h3>Formations</h3>
     <p>Developpeur WEB</p>
@@ -78,10 +95,7 @@
     <p>ECOFIH</p>
     <p>2016-2019</p>
 </div>
-</section>
-
-<section>
-    <div>
+  <div>
     <h3>Expériences Professionnelles</h3>
     <p>Developpeur WEB</p>
     <p>Centre européen de Formation</p>
