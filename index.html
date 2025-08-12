@@ -1,10 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
     <!--INTRODUCTION AVEC LES DIFFERENTS LIENS-->
 <head>
-    </style>
-    <link rel="stylesheet" href="./ASSETS/CSS/start-styles.css">
-    <link rel="stylesheet" href="./Icones/css/all.css">
+    <link rel="stylesheet" href="./assets/css/start-styles.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon CV en ligne</title>
@@ -14,27 +13,26 @@
      <!--EN TETE DU CV AVEC PRESENTATION, PHOTO DE PROFIL, COORDONNEES + ICONES -->
     <header>
     <div class="profile-picture">
-        <a href="MOI.JPG" target="fenêtre définie"></a>
-        <img src="MOI.JPG" alt="photo de profile">
+    <a href="MOI.JPG" target="fenêtre définie"><img class="profile" src="MOI.JPG" alt="photo de profile"></a>
      </div>
      <div class="infos">
           <!--PRESENTATION-->
         <h1>Sinzogan Audrey</h1>
         <h2>Developpeur Web et Web Mobile</h2>
          <!--ICONE MAIL-->
-        <i class="fa-regular fa-envelope"></i>
+        <img src="icones/enveloppe.png" alt="enveloppe mail">&nbsp;
         <a href="mailto:" target="charline-zozo@live.fr">Mail</a>
-          <!--ICONE TELEPHONE-->
-        <i class="fa-solid fa-phone"></i>
+          <!--ICONE TELEPHONE-->&nbsp;&nbsp;&nbsp;
+        <img src="icones/telephone.png" alt="telephone">&nbsp;
         <a href="tel:" target="0645760010">Téléphone</a>
-          <!--ICONE MAISON-->
-        <i class="fa-regular fa-house"></i>
+          <!--ICONE MAISON--> <br>
+        <img src="icones/maison-silhouette-noire-sans-porte.png" alt="maison">&nbsp;
         <a href="https://www.google.fr/maps/place/Louvres/@49.0493849,2.4991058,17z/data=!3m1!4b1!4m6!3m5!1s0x47e63fa3fc0f5fe5:0xb543ad30a194070d!8m2!3d49.0493849!4d2.5016807!16s%2Fg%2F121hg1y4?entry=ttu&g_ep=EgoyMDI1MDgwNS4wIKXMDSoASAFQAw%3D%3D" target="fenêtre definie">Adresse</a>
-         <!--ICONE VOITURE-->
-        <i class="fa-regular fa-car"></i>
-        <p>Permis B</p>
+         <!--ICONE VOITURE-->&nbsp;&nbsp;&nbsp;
+        <img src="icones/auto.png" alt="">&nbsp;
+        <a href="#">Permis B</a>
     </div>
-    </header> 
+     </header> 
      <!--CORPS DU CV AVEC PRSENTATION DES DIFFERENTES COMPETENCES -->
 <main>
 <div class="compétences">
@@ -44,13 +42,11 @@
 <p class="nota">CSS</p>
 <p class="not">Javascript</p>
 <p class="no">PHP</p>
-
-
  <!--COMPETENCES EN LANGUES -->
   <h3>Langues</h3>
   <hr class="one">
 <p>Français &nbsp; &nbsp; &nbsp; &nbsp; Langue maternelle</p>
-<p>Anglais  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Intermédiaire</p>
+<p>Anglais  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Intermédiaire</p>
 <p>Espagnol  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Notions </p>
  <!--LES DIFFERENTES QUALITES -->
     <h3> Qualités</h3>
@@ -70,11 +66,8 @@
     <li>Cuisine</li>
     <li>Balades</li>
 </ul>
-
 </div>
-
  <!--PARTIE SUR MON PROFILS ET MES DIFFERENTES EXPERIENCES -->
-
 <div class="expériences">
     <!--PARTIE SUR MON PROFILS -->
     <h3>Profil</h3>
@@ -83,58 +76,72 @@
         J'ai effectué mes études dans le domaine de l'hôtellerie-restauration et son management.
         je n'ai pas poursuivis dans ce secteur à l'obtention de mes dipômes, j'ai des expériences en logistique et en administratif. 
         Je suis retourné dans mon secteur d'activité il y a 1 ans et aujourd'hui ce métier ne me convient plus. 
-        Je souhaite devenir développeuse web et web mobile car je trouve le code passionnant et la création de site interet exaltante. 
-    </p>
+        Je souhaite devenir développeuse web et web mobile car je trouve le code passionnant et la création de site interet exaltante.</p>
 <!--PARTIE SUR MES DIFFERENTES FORMATIONS -->
 <h3>Formations</h3>
 <hr>
-    <section>
     <!--FORMATION 1 -->
-    <p class="ecole">Developpeur WEB</p>
+    <div>
+    <p class="formation">Developpeur WEB</p>
     <p class="ecole">Centre européen de Formation</p>
     <p class="date">En cours</p>
-    </section>
+    </div>
      <!--FORMATION 2 -->
-     <section>
-    <p class="ecole">Licence Siences Humaines et Sociales</p>
+     <div>
+    <p class="formation">Licence Siences Humaines et Sociales</p>
     <p class="ecole">EPMT</p>
     <p class="date">2019-2020</p>
-     </section>
+    </div>
     <!--FORMATION 3 -->
-   <section>
-    <p class="ecole">Remise a Niveau BTS - Hôtellerie-Restauration</p>
+    <div>
+    <p class="formation">Remise a Niveau BTS - Hôtellerie-Restauration</p>
     <p class="ecole">ECOFIH</p>
     <p class="date">2016-2019</p>
-   </section>
+    </div>
+    <!--PARTIE SUR MES DIFFERENTS STAGES -->
+    <h3>Stages</h3>
+<hr>
+    <!--STAGES -->
+    <div>
+    <p class="formation">Vendeuse</p>
+    <p class="ecole">Epicerie Africaine</p>
+    <p class="date">Juin à Juillet 2013</p>
+    </div>
+     <!--STAGE 2 -->
+     <div>
+    <p class="formation">Ecole maternelle</p>
+    <p class="ecole">Bobigny</p>
+    <p class="date">Septembre à Octobre 201</p>
+    </div>
     <!--PARTIE SUR MES DIFFERENTES EXPERIENCES PROFESSONNELLES -->
     <h3>Expériences Professionnelles</h3>
     <hr>
     <!--EXPERIENCES 1 -->
-<section>
+    <div>
     <p class="job">Free-lance Restauration</p>
-    <p class="job">Prestation de service en cuisine </p>
+    <p class="ecole">Prestation de service en cuisine </p>
     <p class="date">En cours</p>
-</section>
+    </div>
     <!--EXPERIENCES 2 -->
-<section>
+    <div>
     <p class="job">Commercial Sédentaire</p>
-    <p class="job">Mills</p>
+    <p class="ecole">Mills</p>
     <p class="date">Juillet 2024 à Juin 2024</p>
-</section>
+    </div>
     <!--EXPERIENCES 3 -->
-<section>
+    <div>
     <p class="job">Assistante administrative</p>
-    <p class="job">Aldi </p>
+    <p class="ecole">Aldi </p>
     <p class="date">Fevrier 2023 à Juin 2023</p>
-</section>
+    </div>
 </div>
-</section>
 </main>
-
 <footer>
-    <i class="fa-brands fa-linkedin" style="color: #ffffff"></i>
-    <i class="fa-brands fa-github" style="color: #ffffff"></i>
-    <i class="fa-brands fa-instagram" style="color: #ffffff"></i>
+<a href="https://fr.linkedin.com/"><img class="icones" src="icones/logo-linkedin.png" alt="linkdin"></a>
+  &nbsp;
+  <img class="icones" src="icones/github.png" alt="github">
+  &nbsp;
+  <a href="https://www.instagram.com/"><img class="icones" src="icones/instagram.png" alt="instagram"></a>
     <p><small>Mis à jour le 10/08/2025</small></p>
 </footer>
 </body>
